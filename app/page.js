@@ -430,25 +430,25 @@ export default function Home() {
                             <div className="max-w-sm overflow-hidden rounded-xl bg-white shadow-lg dark:bg-stone-900">
                                 <Image
                                     className="h-64 w-full object-cover"
-                                    src="/l200.jpg"
-                                    alt="Mitsubishi L200"
+                                    src="/jetta.jpg"
+                                    alt="Jetta GLI"
                                     width={400}
                                     height={250}
                                 />
 
                                 <div className="px-6 py-4">
                                     <h2 className="mb-2 text-base font-semibold">
-                                        Mitsubishi L200 Triton Outdoor HPE 2021
+                                        Volkswagen Jetta GLI 2023/2024
                                     </h2>
 
                                     {/* INFO GRID */}
                                     <div className="mt-3 grid grid-cols-3 gap-4 text-sm text-stone-600 dark:text-stone-400">
                                         <span className="flex items-center gap-2">
-                                            <Gauge className="h-4 w-4" /> 197.000 km
+                                            <Gauge className="h-4 w-4" /> 25.000 km
                                         </span>
 
                                         <span className="flex items-center gap-2">
-                                            <CalendarDays className="h-4 w-4" /> 2021
+                                            <CalendarDays className="h-4 w-4" /> 2023/2024
                                         </span>
 
                                         <span className="flex items-center gap-2">
@@ -464,7 +464,7 @@ export default function Home() {
                                         </span>
 
                                         <span className="flex items-center gap-2 font-semibold text-green-600">
-                                            <DollarSign className="h-4 w-4" /> R$ 189.900
+                                            <DollarSign className="h-4 w-4" /> R$ 219.000
                                         </span>
                                     </div>
                                 </div>
